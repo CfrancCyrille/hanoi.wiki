@@ -1,2 +1,3 @@
 Cette page est consacrée à vos questions sur le Projet Hanoi...
 
+Pour toute nouvelle question : créer une issue ou envoyer un message à : francois.cyrille@gmail.com
